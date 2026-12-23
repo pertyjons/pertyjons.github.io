@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 72" shape-rendering="crispEdges">
+  <path fill="#dfe4fa" d="M5 61h14v-3h65v2h16v3h-7v2H67v3H14v-3H5z"/>
+  <g stroke="#202958" stroke-width="2" stroke-linejoin="round">
+    <path fill="none" d="M72 45h11q10 0 6 6t2 8"/>
+    <path fill="#8597ed" d="M32 46h38v10H32zM27 8h46v2h3v2h3v37h-3v2H31z"/>
+    <rect fill="#d2dbff" x="24" y="8" width="46" height="43" rx="3"/>
+    <path stroke="white" d="M26 13v-2h2v-1h39"/>
+    <rect x="30" y="14" width="34" height="24" fill="#222c65" rx="3"/>
+    <path stroke="#91fff1" d="M37 22h2v2h2v2h-2v2h-2m7 1h9"/>
+    <path d="M50 44h13m10-8h3m-3 4h3m-3 4h3"/>
+    <path stroke="#4355da" d="M31 44h4"/>
+    <path fill="#94a7fa" d="M22 55h43l4 7v3H16v-3zM82 57h8l4 4v3H80v-4z"/>
+    <path fill="#edf1ff" d="M22 55h43l4 7H16zM82 57h8l4 4H80z"/>
+  </g>
+  <path stroke="#596bd3" stroke-dasharray="3 1" d="M24 57.5h39M22 59.5h10m20 0h13"/>
+  <path stroke="#596bd3" d="M34 59.5h16M86 57v3"/>
+  <path fill="#5568e4" id="star" d="M12 19h2v4h2v2h3v2h-3v2h-2v4h-2v-4h-2v-2H7v-2h3v-2h2z"/>
+  <use href="#star" transform="translate(82 -4) scale(.8)"/>
+  <path stroke="#8597ed" stroke-width="2" d="M14 44h6m-3-3v6m69-14h6m-3-3v6M5 11h2m90 32h2"/>
+</svg>
