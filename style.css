@@ -10,7 +10,7 @@ body {
   font: 16px/1.5 system-ui, sans-serif;
 }
 a { text-decoration: none; color: inherit; }
-header, header strong, header a, .intro {
+header, header strong, nav, nav a, .intro {
   display: flex;
   align-items: center;
   gap: 10px;
@@ -26,7 +26,10 @@ header span {
   text-align: center;
   border-radius: 8px;
 }
-header a { font: 14px monospace; }
+nav { gap: 20px; font-size: 14px; font-weight: 500; }
+nav a { min-height: 44px; min-width: 24px; justify-content: center; }
+nav a:last-child { font: 14px monospace; }
+nav a:hover { text-decoration: underline; text-underline-offset: 4px; }
 .intro { margin: 34px 0; }
 h1, h2, p, ul { margin: 0; }
 h1 { font-size: clamp(44px, 7vw, 72px); letter-spacing: -.065em; line-height: 1.15; }
@@ -71,9 +74,10 @@ li p { font-size: 15px; }
   .intro img { width: 28%; height: auto; }
   .intro p { font-size: 16px; }
 }
-@media (max-width: 540px) {
-  header strong { font-size: 16px; }
-  header a { font-size: 12px; gap: 5px; }
+@media (max-width: 600px) {
+  header { flex-direction: column; align-items: flex-start; padding: 18px 0 4px; gap: 4px; }
+  nav { width: 100%; justify-content: space-between; gap: 5px; }
+  nav a:last-child { font-size: 12px; gap: 5px; }
   .intro { display: grid; grid-template-columns: 1fr auto; margin: 20px 0 26px; }
   .intro div { display: contents; }
   .intro img { grid-area: 1 / 2; width: 28vw; }
