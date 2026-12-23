@@ -32,6 +32,7 @@ nav svg { width: 20px; height: 20px; fill: currentColor; }
 nav span { font: 14px monospace; }
 nav a:last-child { padding-left: 12px; }
 .intro { margin: 34px 0; }
+.intro img { width: clamp(88px, 18vw, 144px); height: auto; border-radius: 20%; }
 h1, h2, p, ul { margin: 0; }
 h1 { font-size: clamp(44px, 7vw, 72px); letter-spacing: -.065em; line-height: 1.15; }
 h1 span, a:hover, a:focus-visible { color: var(--accent); }
@@ -92,7 +93,6 @@ h2 a::after { content: ""; position: absolute; inset: 0; border-radius: 14px; }
 .meta a:hover { text-decoration: underline; }
 @media (max-width: 800px) {
   ul { grid-template-columns: 1fr; }
-  .intro img { width: 28%; height: auto; }
   .intro p { font-size: 16px; }
 }
 @media (max-width: 600px) {
@@ -104,7 +104,7 @@ h2 a::after { content: ""; position: absolute; inset: 0; border-radius: 14px; }
   nav a:last-child { padding: 0; }
   .intro { display: grid; grid-template-columns: 1fr auto; margin: 20px 0 26px; }
   .intro div { display: contents; }
-  .intro img { grid-area: 1 / 2; width: 28vw; }
+  .intro img { grid-area: 1 / 2; }
   .intro p { grid-column: span 2; margin: 0; }
   li { padding: 18px; gap: 10px 12px; grid-template-columns: 36px 1fr; }
   li svg { grid-row: auto; width: 36px; padding: 7px; }
