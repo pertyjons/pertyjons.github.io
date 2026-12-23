@@ -11,14 +11,26 @@
   <header>
     <strong><span aria-hidden="true">&gt;_</span> Per Jonsson</strong>
     <nav aria-label="Social profiles">
-      <a href="https://www.linkedin.com/in/perjonsson/">LinkedIn</a>
-      <a href="https://bsky.app/profile/snusperty.bsky.social">Bluesky</a>
-      <a href="https://x.com/perty">X</a>
-      <a href="https://github.com/pertyjons">
-        <svg viewBox="0 0 16 16" width="19" height="19" fill="currentColor" aria-hidden="true">
+      <a href="https://www.linkedin.com/in/perjonsson/" aria-label="LinkedIn" title="LinkedIn">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path fill-rule="evenodd" d="M21 2H3a1 1 0 0 0-1 1v18a1 1 0 0 0 1 1h18a1 1 0 0 0 1-1V3a1 1 0 0 0-1-1ZM8 19H5V9.5h3ZM6.5 8.2a1.75 1.75 0 1 1 0-3.5 1.75 1.75 0 0 1 0 3.5ZM19 19h-3v-5.2c0-2.7-3-2.5-3 0V19h-3V9.5h2.9v1.3C14 8.7 19 8 19 13.4Z"/>
+        </svg>
+      </a>
+      <a href="https://bsky.app/profile/snusperty.bsky.social" aria-label="Bluesky" title="Bluesky">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path fill-rule="evenodd" d="M12 10.8C10.9 8.6 7.9 4.5 5.2 2.6 2.7.9 1.7 1.2 1.1 1.5.4 1.8.2 2.9.2 3.5c0 .7.4 5.5.7 6.3.8 2.8 3.7 3.7 6.4 3.3-4.8.8-6 3.4-3.3 6.1 5 5.1 7.2-1.3 8-4.1.8 2.8 3 9.2 8 4.1 2.7-2.7 1.5-5.3-3.3-6.1 2.7.4 5.6-.5 6.4-3.3.3-.8.7-5.6.7-6.3 0-.6-.2-1.7-.9-2-.6-.3-1.6-.6-4.1 1.1-2.7 1.9-5.7 6-6.8 8.2Z"/>
+        </svg>
+      </a>
+      <a href="https://x.com/perty" aria-label="X" title="X">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path fill-rule="evenodd" d="M2 2h6.2l5.2 7.1L19.6 2H22l-7.5 8.6L22.5 22h-6.2l-5.7-7.9L3.7 22H1.3l8.2-9.4ZM5 3.6l12.1 16.8h2.3L7.3 3.6Z"/>
+        </svg>
+      </a>
+      <a href="https://github.com/pertyjons" aria-label="GitHub @pertyjons" title="GitHub">
+        <svg viewBox="0 0 16 16" aria-hidden="true">
           <path d="M8 0a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38v-1.49c-2.23.49-2.7-.95-2.7-.95-.36-.93-.89-1.17-.89-1.17-.73-.5.05-.49.05-.49.8.06 1.23.83 1.23.83.72 1.23 1.88.88 2.34.67.07-.52.28-.88.51-1.08-1.78-.2-3.64-.89-3.64-3.96 0-.88.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.22 2.2.82a7.7 7.7 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.08-1.87 3.75-3.65 3.95.29.25.54.74.54 1.49v2.2c0 .21.15.46.55.38A8 8 0 0 0 8 0Z"/>
         </svg>
-        @pertyjons
+        <span>@pertyjons</span>
       </a>
     </nav>
   </header>
@@ -26,51 +38,78 @@
     <div class="intro">
       <div>
         <h1>Projects<span>.</span></h1>
-        <p>Audio software, retro computing, and developer tools.</p>
+        <p>I’m Per, a software developer based in Stockholm. I build music software and developer tools. I also dig into how old Amiga games work.</p>
       </div>
       <img src="computer.svg" alt="" width="216" height="144">
     </div>
     <ul>
-      <li><a href="https://github.com/pertyjons/pertylizer">
+      <li>
         <svg class="purple" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 10v4m4-8v12m4-16v20m4-15v10m4-12v14m4-9v4"/></svg>
-        <h2>Pertylizer</h2>
+        <h2><a href="https://github.com/pertyjons/pertylizer">Pertylizer</a></h2>
         <p>A modular synthesizer built in Rust with a pattern sequencer and spatial audio.</p>
-      </a></li>
-      <li><a href="https://github.com/pertyjons/sid-analyzer">
+        <div class="meta">
+          <span class="rust">Rust</span>
+        </div>
+      </li>
+      <li>
         <svg class="teal" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 17V6l12-3v11M8 10l12-3"/><ellipse cx="5" cy="18" rx="3" ry="2.5"/><ellipse cx="17" cy="15" rx="3" ry="2.5"/></svg>
-        <h2>SID Analyzer</h2>
+        <h2><a href="https://github.com/pertyjons/sid-analyzer">SID Analyzer</a></h2>
         <p>Explore music from Commodore 64 SID files and export it as MIDI or editable Pertylizer projects.</p>
-      </a></li>
-      <li><a href="https://github.com/pertyjons/amiga-re">
+        <div class="meta">
+          <span class="rust">Rust</span>
+        </div>
+      </li>
+      <li>
         <svg class="blue" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M9 17v4m6-4v4m-9 0h12M6 8l2 2-2 2m5 0h4"/></svg>
-        <h2>amiga-re</h2>
+        <h2><a href="https://github.com/pertyjons/amiga-re">amiga-re</a></h2>
         <p>Reverse engineering tools for Amiga software. Trace 68000 code and recover graphics and audio.</p>
-      </a></li>
-      <li><a href="https://github.com/pertyjons/bounty-hunter-remake">
+        <div class="meta">
+          <span class="rust">Rust</span>
+        </div>
+      </li>
+      <li>
         <svg class="orange" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h10q4 0 5 11c.4 4-2.5 4-4 2l-2-3H8l-2 3c-1.5 2-4.4 2-4-2Q3 5 7 5Z M6 10h4M8 8v4m7-1h.2M18 9h.2"/></svg>
-        <h2>Bounty Hunter Remake</h2>
+        <h2><a href="https://github.com/pertyjons/bounty-hunter-remake">Bounty Hunter Remake</a></h2>
         <p>A cross-platform Rust port of Bounty Hunter, a 1990s platform game for the Amiga 500.</p>
-      </a></li>
-      <li><a href="https://github.com/pertyjons/pert-ui">
+        <div class="meta">
+          <span class="rust">Rust</span>
+          <span class="assembly">Assembly</span>
+        </div>
+      </li>
+      <li>
         <svg class="teal" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3" width="20" height="18" rx="2"/><path d="M2 8h20M9 8v13"/></svg>
-        <h2>pert-ui</h2>
+        <h2><a href="https://github.com/pertyjons/pert-ui">pert-ui</a></h2>
         <p>A Rust framework for building desktop interfaces with split panes, tabs, and floating windows.</p>
-      </a></li>
-      <li><a href="https://github.com/pertyjons/pertylizer-font">
+        <div class="meta">
+          <span class="rust">Rust</span>
+          <a href="https://pertyjons.github.io/pert-ui/gallery/">Live demo ↗</a>
+        </div>
+      </li>
+      <li>
         <svg class="purple" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9V4h18v5M12 4v16m-4 0h8"/></svg>
-        <h2>Pertylizer Font</h2>
-        <p>400 monochrome icons for synths, audio plug-ins, and recording software in TrueType and SVG formats.</p>
-      </a></li>
-      <li><a href="https://github.com/pertyjons/result">
+        <h2><a href="https://github.com/pertyjons/pertylizer-font">Pertylizer Font</a></h2>
+        <p>Over 400 monochrome icons for synths, audio plug-ins, and recording software in TrueType and SVG formats.</p>
+        <div class="meta">
+          <span class="python">Python</span>
+          <a href="https://pertyjons.github.io/pertylizer-font/">Browse icons ↗</a>
+        </div>
+      </li>
+      <li>
         <svg class="orange" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 6l-5 6 5 6m10-12 5 6-5 6M14 3l-4 18"/></svg>
-        <h2>Result</h2>
+        <h2><a href="https://github.com/pertyjons/result">Result</a></h2>
         <p>A Rust-inspired library for handling success and failure explicitly in Java 25.</p>
-      </a></li>
-      <li><a href="https://github.com/pertyjons/misc">
+        <div class="meta">
+          <span class="java">Java</span>
+        </div>
+      </li>
+      <li>
         <svg class="blue" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 18V6a2 2 0 0 1 2-2h6l3 3h7a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2ZM2 10h20"/></svg>
-        <h2>Misc</h2>
+        <h2><a href="https://github.com/pertyjons/misc">Misc</a></h2>
         <p>Small utilities and snippets, including an XML formatter for Apache JMeter.</p>
-      </a></li>
+        <div class="meta">
+          <span class="beanshell">BeanShell</span>
+        </div>
+      </li>
     </ul>
   </main>
 </body>

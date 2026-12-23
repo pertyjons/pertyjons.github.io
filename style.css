@@ -18,7 +18,7 @@ header, header strong, nav, nav a, .intro {
 header, .intro { justify-content: space-between; }
 header { padding: 24px 0; border-bottom: 1px solid #dfe2eb; }
 header strong { font-size: 19px; letter-spacing: -.6px; }
-header span {
+header strong span {
   background: var(--accent);
   color: white;
   font: bold 19px/32px monospace;
@@ -26,20 +26,22 @@ header span {
   text-align: center;
   border-radius: 8px;
 }
-nav { gap: 20px; font-size: 14px; font-weight: 500; }
-nav a { min-height: 44px; min-width: 24px; justify-content: center; }
-nav a:last-child { font: 14px monospace; }
-nav a:hover { text-decoration: underline; text-underline-offset: 4px; }
+nav { gap: 2px; }
+nav a { min-height: 44px; min-width: 44px; justify-content: center; }
+nav svg { width: 20px; height: 20px; fill: currentColor; }
+nav span { font: 14px monospace; }
+nav a:last-child { padding-left: 12px; }
 .intro { margin: 34px 0; }
 h1, h2, p, ul { margin: 0; }
 h1 { font-size: clamp(44px, 7vw, 72px); letter-spacing: -.065em; line-height: 1.15; }
 h1 span, a:hover, a:focus-visible { color: var(--accent); }
 p { color: #545d73; }
-.intro p { margin-top: 10px; font-size: 18px; }
+.intro p { max-width: 640px; margin-top: 10px; font-size: 18px; }
 ul { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; padding: 0; list-style: none; }
-li a {
+li {
+  position: relative;
   display: grid;
-  height: 100%;
+  grid-template-rows: auto 1fr auto;
   grid-template-columns: 44px 1fr;
   align-content: start;
   gap: 5px 16px;
@@ -49,7 +51,7 @@ li a {
   padding: 24px;
   box-shadow: 0 2px 3px #1a204006;
 }
-li a:is(:hover, :focus-visible) { border-color: var(--accent); }
+li:is(:hover, :focus-within) { border-color: var(--accent); }
 li svg {
   grid-row: span 2;
   width: 44px;
@@ -66,24 +68,46 @@ li svg {
 .orange { color: #c35518; background: #ffecdf; }
 .teal { color: #008477; background: #def7f1; }
 h2 { font-size: 20px; letter-spacing: -.035em; line-height: 1.3; }
-h2::before { content: "↗"; float: right; color: #78839c; margin-left: 5px; font-weight: normal; }
-a:hover h2::before { color: inherit; }
+h2 a::before { content: "↗"; float: right; color: #78839c; margin-left: 5px; font-weight: normal; }
+h2 a:hover::before { color: inherit; }
 li p { font-size: 15px; }
+h2 a::after { content: ""; position: absolute; inset: 0; border-radius: 14px; }
+.meta {
+  grid-column: 2;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 8px;
+  font-size: 13px;
+}
+.meta span { display: flex; align-items: center; gap: 6px; color: #545d73; }
+.meta span::before { content: ""; width: 9px; height: 9px; border-radius: 50%; background: var(--dot); }
+.rust { --dot: #c35e31; }
+.assembly { --dot: #8657bf; }
+.python { --dot: #3572a5; }
+.java { --dot: #aa5511; }
+.beanshell { --dot: #008477; }
+.meta a { position: relative; margin-left: auto; color: var(--accent); font-weight: 600; }
+.meta a:hover { text-decoration: underline; }
 @media (max-width: 800px) {
   ul { grid-template-columns: 1fr; }
   .intro img { width: 28%; height: auto; }
   .intro p { font-size: 16px; }
 }
 @media (max-width: 600px) {
-  header { flex-direction: column; align-items: flex-start; padding: 18px 0 4px; gap: 4px; }
-  nav { width: 100%; justify-content: space-between; gap: 5px; }
-  nav a:last-child { font-size: 12px; gap: 5px; }
+  header { padding: 14px 0; gap: 0; }
+  header strong { font-size: 16px; gap: 6px; }
+  nav { gap: 0; }
+  nav span { display: none; }
+  nav a { min-width: clamp(36px, 11vw, 44px); }
+  nav a:last-child { padding: 0; }
   .intro { display: grid; grid-template-columns: 1fr auto; margin: 20px 0 26px; }
   .intro div { display: contents; }
   .intro img { grid-area: 1 / 2; width: 28vw; }
   .intro p { grid-column: span 2; margin: 0; }
-  li a { padding: 18px; gap: 10px 12px; grid-template-columns: 36px 1fr; }
+  li { padding: 18px; gap: 10px 12px; grid-template-columns: 36px 1fr; }
   li svg { grid-row: auto; width: 36px; padding: 7px; }
   h2 { font-size: 18px; align-self: center; }
-  li p { grid-column: span 2; }
+  li p, .meta { grid-column: span 2; }
 }
