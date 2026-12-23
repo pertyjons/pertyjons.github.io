@@ -5,6 +5,25 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Projects · Per Jonsson</title>
   <meta name="description" content="Per Jonsson’s public GitHub projects, from modular synthesizers and retro computing to developer tools.">
+  <link rel="canonical" href="https://pertyjons.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://pertyjons.github.io/">
+  <meta property="og:title" content="Projects · Per Jonsson">
+  <meta property="og:description" content="Per Jonsson’s public GitHub projects, from modular synthesizers and retro computing to developer tools.">
+  <meta property="og:image" content="https://pertyjons.github.io/share.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Projects by Per Jonsson, with a pixel art portrait of Per in a cap and sunglasses.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:creator" content="@perty">
+  <script>
+    // Apply the saved preference before the first paint.
+    try {
+      const theme = localStorage.getItem('theme');
+      if (theme === 'light' || theme === 'dark') document.documentElement.dataset.theme = theme;
+    } catch { /* Storage may be disabled. */ }
+  </script>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -33,6 +52,30 @@
         <span>@pertyjons</span>
       </a>
     </nav>
+    <label class="theme" hidden>
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <g class="system"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M12 17v4m-5 0h10"/></g>
+        <g class="light"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></g>
+        <path class="dark" d="M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10Z"/>
+      </svg>
+      <select aria-label="Color theme" title="Color theme">
+        <option value="system">System</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+      </select>
+    </label>
+    <script>
+      const picker = document.querySelector('.theme select');
+      const root = document.documentElement;
+      picker.value = root.dataset.theme || 'system';
+      picker.addEventListener('change', () => {
+        root.dataset.theme = picker.value;
+        try {
+          localStorage.setItem('theme', picker.value);
+        } catch { /* The selection still applies to this page. */ }
+      });
+      picker.parentElement.hidden = false;
+    </script>
   </header>
   <main>
     <div class="intro">
