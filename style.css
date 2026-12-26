@@ -110,6 +110,7 @@ h2 a::after { content: ""; position: absolute; inset: 0; border-radius: 14px; }
 .java { --dot: light-dark(#aa5511, #fbc177); }
 .beanshell { --dot: light-dark(#008477, #62ddc8); }
 .meta a { position: relative; margin-left: auto; color: var(--accent); font-weight: 600; }
+.meta a + a { margin-left: 0; }
 .meta a:hover { text-decoration: underline; }
 @media (max-width: 800px) {
   ul { grid-template-columns: 1fr; }
